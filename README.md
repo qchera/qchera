@@ -8,9 +8,11 @@ I have three years of commercial experience across fintech, HR-tech, AI products
 
 ## Selected work
 
+- **Broker research PDF extraction** (Python). Rewrote the Java parsers for 206 brokers in Python as a drop-in replacement, checked with golden tests and diffs against the Java output. Per-broker rules now live in schema-validated YAML: 86 brokers give identical results on 2,698 PDFs. Rules run first, with a fallback to the client's fine-tuned extraction model.
 - **Real-time trading platform** for stocks, futures and crypto, about 1,500 monthly active users. I'm the sole developer. After taking it over I found and removed a supply-chain malware injection (an obfuscated loader hidden in the build config), then set up automated code review and security scanning so unchecked code no longer reaches production.
-- **US HR and benefits platform.** Built the HubSpot integration that served as the system of record for contacts, policies, enrollments and custom objects. The hard part was staying within rate limits under heavy traffic: batched reads and writes, request throttling, and 429-aware retries with exponential backoff, `Retry-After` and jitter. On the same product I integrated Stripe payments and raised the landing page from about 50 to a stable 90+ on PageSpeed.
-- **Product catalog for a building-materials supplier** (Next.js, Supabase), built solo. Cut shared client JS by 41%, render-blocking CSS by 64% and the form bundle by about 80%. Lighthouse Accessibility is 100 on every page, and price edits go live in under a second through a Postgres trigger instead of a 5-minute cache. 430+ unit tests with mutation checks keep it that way.
+- **US HR and benefits platform.** Built the HubSpot integration that served as the system of record for contacts, policies, enrollments and custom objects. The hard part was staying within rate limits under heavy traffic: batched reads and writes, request throttling, and 429-aware retries with exponential backoff, `Retry-After` and jitter.
+- **AI podcast platform for speakers.** Onboarding with LinkedIn OAuth and AI-generated bio and topics. Raised the landing page's Lighthouse performance score from 34 to 90 on desktop, and migrated all services from OpenAI to Gemini with structured output.
+- **Product catalog for a building-materials supplier** (Next.js, Supabase), built solo. Cut shared client JS by 41%, render-blocking CSS by 64% and the form bundle by over 70%. Price edits go live right away through a Postgres trigger instead of a 5-minute cache, and 1,100+ tests keep it that way.
 
 ## AI in products and in my workflow
 
